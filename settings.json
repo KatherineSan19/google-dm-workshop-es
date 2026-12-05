@@ -1,6 +1,6 @@
 {
 	"thresholds": {
-		"local": 0.4,
+		"local": 0.8,
 		"cloud": 0.7
 	},
 	"floors": [
@@ -10,9 +10,44 @@
 			"closed": false
 		},
 		{
+			"name": "Emergencias",
+			"description": "Atención urgente a cualquier hora. Tuve un accidente, me corté, me siento muy mal, necesito un médico ya.",
+			"closed": false
+		},
+		{
+			"name": "Laboratorio",
+			"description": "Análisis de sangre y de orina. Vengo a sacarme sangre, a dejar una muestra, a buscar mis resultados.",
+			"closed": false
+		},
+		{
+			"name": "Pediatría",
+			"description": "Médicos de niños y bebés. Mi hijo tiene fiebre, traigo a la bebé a su control, vacunas para niños.",
+			"closed": false
+		},
+		{
+			"name": "Traumatología",
+			"description": "Huesos, músculos y golpes. Me doblé el tobillo, me duele la rodilla, creo que me quebré un brazo.",
+			"closed": false
+		},
+		{
+			"name": "Cardiología",
+			"description": "Médicos del corazón. Me duele el pecho, tengo la presión alta, vengo a un electrocardiograma.",
+			"closed": false
+		},
+		{
+			"name": "Maternidad",
+			"description": "Embarazos y partos. Mi esposa va a dar a luz, vengo a una ecografía, visito a un recién nacido.",
+			"closed": false
+		},
+		{
+			"name": "Cirugía",
+			"description": "En espe piso ingresan las personas que ingresan al quirofano para operaciones",
+			"closed": false
+		},
+		{
 			"name": "Terraza",
 			"description": "Al aire libre, arriba de todo. Quiero tomar aire, ver la ciudad, subir al último piso.",
-			"closed": false
+			"closed": true
 		}
 	]
 }
